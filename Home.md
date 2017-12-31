@@ -36,7 +36,7 @@ Just to be thorough, considering this is for super noobs, please don't type in t
 - Switching into the branch
 > `yourname$ git checkout name-of-branch`
 
-This way, you avoid accidentally breaking the master branch. _Note: whenever you checkout into a new branch, all of your uncommitted changes come with you. So make sure you add, commit, and possibly push whatever changes you made first._
+This way, you avoid accidentally breaking the master branch. _Note: whenever you checkout into a new branch, all of your uncommitted changes come with you._
 
 2. Let's say you feel like you're done with your nugget-locator, and you want me to publish those changes on chickennuggs.com. You can now merge nugget-locator with your master, push your changes, and submit a pull request. I will review your changes and decide whether or not to merge yours with mine. (My master branch is what is shown when you go to chickennuggs.com.)
 
