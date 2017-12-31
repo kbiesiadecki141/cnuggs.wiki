@@ -40,7 +40,7 @@ This way, you avoid accidentally breaking the master branch. _Note: whenever you
 
 2. Let's say you feel like you're done with your nugget-locator, and you want me to publish those changes on chickennuggs.com. You can now merge nugget-locator with your master, push your changes, and submit a pull request. I will review your changes and decide whether or not to merge yours with mine. (My master branch is what is shown when you go to chickennuggs.com.)
 
-This got like, way longer than intended, especially considering I will probably be the only person who will ever get down this far. But if you did make it, congrats. Glad you joined the git-club and I hope we can collaboratively make a cool website! (Read: even though this website is a joke not to be taken seriously, I actually want this to be a cool side project. Which is why I'm being so extra rn.)
+This got like, way longer than intended, especially considering I will probably be the only person who will ever get down this far. But if you did make it, congrats. Glad you joined the git-club and I hope we can collaboratively make a cool website! 
 
 
 
