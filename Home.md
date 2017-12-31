@@ -14,7 +14,7 @@ This is for all of you GitHub noobs (**cough** Karen **cough** love ya boi) out 
 and your computer will say something to the effect of
 > `yourname$ giiirlll you need to install developer tools`
 
-and then it'll do it for you. If you're using Windows, you're on your own. (Don't worry though; it's really not complex at all.)
+and then it'll do it for you. When it prompts you to install Xcode, reject it (unless you want Xcode for your own ventures). If you're using Windows, you're on your own. (Don't worry though; it's really not complex at all.)
 
 Just to be thorough, considering this is for super noobs, please don't type in the `yourname$` part. 
 
