@@ -3,7 +3,10 @@ Welcome to the cnuggs wiki! Here, we will document our progress with chickennugg
 
 ***
 ## Getting Started
-This is for all of you GitHub noobs (**cough** Karen **cough** love ya boi) out there, even though I myself am a GitHub noob by most people's standards. Also, if for some reason you are not a GitHub noob and are reading this anyway, here's a **disclaimer** for you: there are bound to be several opportunities for you to say, "Well, technically..." in this wiki. This is because I am a college freshman; ergo, I am still developing (coding pun unintended). So don't judge me. Thanks. 
+This is for all of you GitHub noobs (**cough** Karen **cough** love ya boi) out there, even though I myself am a GitHub noob by most people's standards. Also, if for some reason you are not a GitHub noob and are reading this anyway, here's a **disclaimer** for you: there are bound to be several opportunities for you to say, "Well, technically..." in this wiki. This is because I am a college ~freshman~ junior now haha; ergo, I am still developing (coding pun unintended). So don't judge me. Thanks. 
+
+## Letter from the editor
+You may be looking at this and thinking, "Wow. This is high effort. Also, reading is hard. Goodbye." Ok, fair; this document is only useful if you read it and try to understand. Yes, you can (and absolutely should!) Google/stack overflow a lot of stuff to answer your git questions and fix your mistakes. But I think sometimes it's nice to understand what you're doing, instead of blindly copying and pasting the most upvoted solution on Stack Overflow with no idea what just happened. We've all been there, and we're all probably going back sooner than we'd like. But I hope that this helps develop your understanding of how it all works so you can act with intention! Also I just think Git is pretty cool and it can make you feel like a wizard or a hacker and that's fun.
 
 ### Step 0: For super noobs
 1. Make a GitHub account.
