@@ -52,8 +52,6 @@ If you've gotten this far, presumably, you have a local copy of cnuggs on your m
 > `yourname$ git merge branch-name`
 - Viewing your local/active branches
 > `yourname$ git branch`
-- Viewing all branches on your computer
-> `yourname$ git checkout`
 - Pulling changes from remote
 > `yourname$ git pull origin master`
 -- The "origin" refers to the name of the remote repository you are pulling from. Usually, it'll be origin or upstream, unless you explicitly add other remote repos (`git remote add name-of-repo https://github.com/repourl.git`). To see your remotes, type `git remote -v`. Origin is your remote; upstream is my remote (in this case).
