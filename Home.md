@@ -18,6 +18,7 @@ and your computer will say something to the effect of
 > `yourname$ giiirlll you need to install developer tools`
 
 and then it'll do it for you. When it prompts you to install Xcode, reject it (unless you want Xcode for your own ventures). 
+
 If you're using Windows or Linux, you should just download Git Bash. If you want to use Github Desktop, you're on your own... I'd recommend just going through the command line :-) Flex on your friends with your ba$h skillz.
 
 Just to be thorough, considering this is for super noobs, please don't type in the `yourname$` part. 
